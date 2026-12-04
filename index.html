@@ -176,7 +176,7 @@ textarea{resize:vertical;min-height:60px}
 <section id="vistaExcel" class="hidden"><div class="tarjeta" style="max-width:620px;margin:0 auto"><h2>📊 Excel de mis reportes</h2><p class="sub">Descarga en un solo archivo Excel <b>todo lo que has reportado</b>: todos tus folios, regiones, salas y productos.</p><div class="notice"><b>Importante:</b> si un reporte tiene varias salas, todas sus salas y productos quedarán incluidos en el mismo archivo.</div><button id="btnExcelTodo" class="btn btn-primario" style="margin-top:10px" onclick="descargarTodoMiExcel()">📥 DESCARGAR TODO EN EXCEL</button><p id="estadoExcel" class="muted" style="margin-top:12px;text-align:center"></p></div></section>
 </div></main>
 <script>// Puente seguro GitHub Pages -> Apps Script. El ID token viaja en el cuerpo POST, nunca en la URL.
-const API_URL='https://script.google.com/macros/s/AKfycbwGl7TaAJt5DJcYXmnchiSrTY3rkaV3bK8bDMKEv2HRdV7Sjrd5RF_V-onCowMnQTWv/exec';
+const API_URL='https://script.google.com/macros/s/AKfycbzgOHXTq0Ng55T8JbeQRi96DU3j5RlVlK2kEH1oDlCPah4u9XxdgG8Hwd9ExN02JTKX/exec';
 let apiFrame=null,apiPending={};
 function apiCall(action,args,onSuccess,onFailure){
   const nonce=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():('N'+Date.now()+Math.random().toString(36).slice(2));
